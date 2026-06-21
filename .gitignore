@@ -1,0 +1,5 @@
+# Build artifact: flattened, installable Agent Skills (run scripts/package-skills.mjs)
+dist/
+
+# Node
+node_modules/

@@ -12,7 +12,7 @@ import { tmpdir } from "node:os";
 import { execFileSync } from "node:child_process";
 
 const ROOT = process.cwd();
-const SKIP = new Set([".git", "node_modules", ".github"]);
+const SKIP = new Set([".git", "node_modules", ".github", "dist"]);
 
 /** Recursively collect all .md files. */
 function markdownFiles(dir) {

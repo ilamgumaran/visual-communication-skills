@@ -90,6 +90,7 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 - [x] **Integrity CI** — `scripts/check-links.mjs` validates every internal link and that every skill is registered; manifest sync is enforced; Mermaid render-check runs alongside.
 - [x] **Self-map** `docs/library-map.md` — the library diagrammed with its own skills.
 - [x] **Live recommender** in `web/` — vanilla JS, no build, powered by the manifest; kept separate so the core stays pure Markdown. Works from disk (`file://`) or served.
+- [x] **Installable as Agent Skills** — `docs/installing-as-agent-skills.md` + `scripts/package-skills.mjs` flatten the family layout into a Claude Code skills root. Makes the "doubles as Agent Skills" claim real; no edits to skills needed.
 
 ### Explicitly *not* doing (and why)
 - **A monolithic "drawing course."** Antithetical to select-what-you-need.

@@ -43,6 +43,7 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 | Domain packs (starting sets by role) | `docs/domain-packs.md` |
 | The library, mapped (self-map diagram) | `docs/library-map.md` |
 | Machine-readable manifest | `skills.json` (generated — `node scripts/build-manifest.mjs`) |
+| Install as Claude Code Agent Skills | `docs/installing-as-agent-skills.md` (`node scripts/package-skills.mjs`) |
 | Contributing / adding a skill | `CONTRIBUTING.md` |
 | Worked examples | `examples/` |
 | Full skill catalog | `skills/README.md` |

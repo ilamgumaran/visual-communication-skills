@@ -45,6 +45,7 @@ visual-communication-skills/
 │   ├── how-to-choose.md           # How the recommendation logic works
 │   ├── composition.md             # How to combine skills into real deliverables
 │   ├── using-with-an-ai-partner.md # The recommend→compose→produce loop with an agent
+│   ├── installing-as-agent-skills.md # Install into Claude Code as native Agent Skills
 │   ├── measuring-the-landing.md   # Every skill's "did it land?" test, in one practice
 │   ├── domain-packs.md            # Opinionated starting sets by role/field
 │   ├── library-map.md             # The library diagrammed with its own skills
@@ -96,6 +97,8 @@ This library doubles as **Agent Skills**. Point Claude Code (or any agent that r
 See **[`docs/using-with-an-ai-partner.md`](docs/using-with-an-ai-partner.md)** for the full recommend → compose → produce loop, and how to keep the partnership real rather than just extracting output.
 
 For programmatic use, **[`skills.json`](skills.json)** is a machine-readable manifest of every skill (name, family, status, one-liner, description, path), generated from the skill frontmatter and kept in sync by CI. For a human, the same data drives an optional **[live recommender](web/)** (`web/index.html`) — open it from disk or serve the repo; no build step.
+
+And because each `SKILL.md` is already in the Agent Skills shape, you can **[install the library into Claude Code](docs/installing-as-agent-skills.md)** and have your agent reach for the right skill automatically — no edits required.
 
 ---
 

@@ -23,6 +23,8 @@ jobs:
         run: node scripts/check-links.mjs
       - name: Check skills.json is in sync
         run: node scripts/build-manifest.mjs --check
+      - name: Check skills are installable as Agent Skills
+        run: node scripts/package-skills.mjs --check
 
   mermaid:
     runs-on: ubuntu-latest

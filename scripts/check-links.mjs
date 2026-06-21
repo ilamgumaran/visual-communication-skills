@@ -9,7 +9,7 @@ import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join, dirname, resolve, relative, extname } from "node:path";
 
 const ROOT = process.cwd();
-const SKIP = new Set([".git", "node_modules"]);
+const SKIP = new Set([".git", "node_modules", "dist"]); // dist = flattened build artifact
 
 function walk(dir) {
   const out = [];

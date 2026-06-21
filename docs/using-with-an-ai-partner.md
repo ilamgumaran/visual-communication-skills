@@ -45,4 +45,8 @@ That single message gives an agent everything it needs to run the whole loop —
 
 ---
 
+To make the loop *native* — so Claude Code reaches for these skills on its own without being pointed at the repo each time — **[install them as Agent Skills](installing-as-agent-skills.md)**.
+
+---
+
 *See [`docs/philosophy.md`](philosophy.md) for the HIO grounding, and the [worked examples](../examples/) for the loop applied end to end in each family.*

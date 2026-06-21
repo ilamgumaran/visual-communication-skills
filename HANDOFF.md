@@ -25,6 +25,7 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 - Web-readable index.html; optional live recommender in `web/` (vanilla JS, no build, manifest-driven)
 - Installable as Claude Code Agent Skills (docs/installing-as-agent-skills.md + scripts/package-skills.mjs)
 - Two renderings for two minds: hand-crafted SVG/PNG (assets/) for organic minds + Mermaid for inorganic; `npm run render` (scripts/render-images.mjs, uses @resvg/resvg-js). Principle in docs/two-renderings-for-two-minds.md
+- Diagram as data: one YAML (diagrams/) → Mermaid + SVG/PNG + EDITABLE PowerPoint (native shapes), themed by persona/objective; engine in lib/diagram/, CLI scripts/diagram.mjs (`npm run diagram`), guide docs/diagram-as-data.md. Pluggable renderer registry (add a format = one entry in lib/diagram/index.mjs). Outputs in diagrams/build/ (gitignored)
 - Catalog + template; everything cross-linked
 
 ## What's next ▶ (see roadmap for the full list)

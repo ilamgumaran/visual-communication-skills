@@ -1,5 +1,8 @@
 # Build artifact: flattened, installable Agent Skills (run scripts/package-skills.mjs)
 dist/
 
+# Build artifact: rendered diagram outputs (run scripts/diagram.mjs)
+diagrams/build/
+
 # Node
 node_modules/

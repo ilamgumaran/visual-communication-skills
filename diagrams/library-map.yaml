@@ -1,0 +1,92 @@
+# A diagram as DATA. This single source of truth renders to Mermaid (for
+# machines), a crafted SVG/PNG (for human eyes), and an editable PowerPoint deck
+# (drag the boxes) — and to any future format, without changing this file.
+#
+#   node scripts/diagram.mjs diagrams/library-map.yaml --format all
+#
+# Styling (colour, font, size, line treatment) lives in the THEME and is
+# templated by persona + objective — try `--persona executive`.
+
+meta:
+  id: library-map
+  title: How a need becomes a message that lands
+  kicker: VISUAL COMMUNICATION SKILLS
+  direction: TD          # Mermaid layout direction
+  audience: default      # default persona (override on the CLI)
+  objective: explain
+
+canvas:
+  width: 960
+  padding: 40
+
+layout:
+  rowGap: 36
+  colGap: 30
+  rows:
+    - [need]
+    - [engine]
+    - [meaning, form, polish]
+    - [test]
+    - [foundations]
+
+nodes:
+  need:
+    label: Your need
+    shape: pill
+    style: ghost
+    w: 176
+    h: 48
+  engine:
+    label: Recommendation Engine
+    sublabel: "routes you by relationship · audience · medium"
+    shape: rect
+    style: primary
+    w: 424
+    h: 74
+  meaning:
+    label: MEANING
+    sublabel: the one point
+    style: step1
+    w: 190
+    h: 86
+  form:
+    label: FORM
+    sublabel: "diagram · chart · slide"
+    style: step2
+    w: 190
+    h: 86
+  polish:
+    label: POLISH
+    sublabel: the foundations
+    style: step3
+    w: 190
+    h: 86
+  test:
+    label: Did it land?
+    shape: diamond
+    style: decision
+    w: 150
+    h: 130
+  landed:
+    label: It landed ✓
+    shape: pill
+    style: success
+    w: 156
+    h: 48
+    at: { x: 700, y: 475 }      # placed to the right of the decision
+  foundations:
+    label: FOUNDATIONS
+    sublabel: "hierarchy · layout · type · color · accessibility — underlie everything"
+    shape: band
+    style: band
+    w: 800
+    h: 84
+
+edges:
+  - { from: need, to: engine }
+  - { from: engine, to: form }
+  - { from: meaning, to: form }
+  - { from: form, to: polish }
+  - { from: form, to: test }
+  - { from: test, to: landed, label: "yes", style: success }
+  - { from: test, to: engine, label: "not yet", style: back }

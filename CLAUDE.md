@@ -44,6 +44,7 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 | The library, mapped (self-map diagram) | `docs/library-map.md` |
 | Two renderings for two minds (organic vs inorganic) | `docs/two-renderings-for-two-minds.md` |
 | Hand-crafted images (SVG source + PNG) | `assets/` (render: `npm run render`) |
+| Diagram-as-data (1 YAML → Mermaid · SVG/PNG · editable PPTX) | `docs/diagram-as-data.md`, `diagrams/`, `lib/diagram/` (`npm run diagram`) |
 | Machine-readable manifest | `skills.json` (generated — `node scripts/build-manifest.mjs`) |
 | Install as Claude Code Agent Skills | `docs/installing-as-agent-skills.md` (`node scripts/package-skills.mjs`) |
 | Contributing / adding a skill | `CONTRIBUTING.md` |

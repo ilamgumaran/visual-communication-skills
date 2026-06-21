@@ -49,3 +49,8 @@ jobs:
         run: npm install
       - name: Render crafted SVGs (fails if any SVG is broken)
         run: npm run render
+      - name: Render diagrams-as-data to all formats (fails if the engine breaks)
+        run: |
+          node scripts/diagram.mjs diagrams/library-map.yaml --format all
+          node scripts/diagram.mjs diagrams/library-map.yaml --persona executive --format pptx,svg
+          node scripts/diagram.mjs diagrams/library-map.yaml --persona engineer --objective report --format pptx,svg

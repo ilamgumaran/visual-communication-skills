@@ -93,8 +93,11 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 - [x] **Installable as Agent Skills** — `docs/installing-as-agent-skills.md` + `scripts/package-skills.mjs` flatten the family layout into a Claude Code skills root. Makes the "doubles as Agent Skills" claim real; no edits to skills needed.
 - [x] **Two renderings for two minds** — crafted SVG/PNG renderings for organic (human) comprehension alongside Mermaid for inorganic (machine) use. `docs/two-renderings-for-two-minds.md`, `assets/` (hand-crafted SVGs), `scripts/render-images.mjs` (`npm run render`). The library self-map and the principle both ship in this dual form.
 
-### Possible next (organic renderings)
-- Hand-craft organic SVG/PNG versions of more high-stakes diagrams (e.g. the architecture worked example, a family-overview hero). The pipeline and pattern are in place; it's now per-diagram craft.
+- [x] **Diagram as data** — one YAML source of truth → Mermaid, crafted SVG/PNG, **and editable PowerPoint** (native shapes), themed by persona + objective, with a pluggable renderer registry so any future format slots in. `docs/diagram-as-data.md`, `diagrams/`, `lib/diagram/`, `scripts/diagram.mjs` (`npm run diagram`).
+
+### Possible next
+- Hand-craft / spec more high-stakes diagrams as data (the architecture worked example, a family-overview hero). The pipeline is in place; it's now per-diagram authoring.
+- Add more renderers (Graphviz DOT, draw.io XML, HTML/Canvas) — each is one entry in the registry.
 
 ### Explicitly *not* doing (and why)
 - **A monolithic "drawing course."** Antithetical to select-what-you-need.

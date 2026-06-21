@@ -7,10 +7,13 @@
   "scripts": {
     "manifest": "node scripts/build-manifest.mjs",
     "render": "node scripts/render-images.mjs",
+    "diagram": "node scripts/diagram.mjs",
     "package-skills": "node scripts/package-skills.mjs",
     "check": "node scripts/check-links.mjs && node scripts/build-manifest.mjs --check && node scripts/package-skills.mjs --check"
   },
   "devDependencies": {
-    "@resvg/resvg-js": "^2.6.2"
+    "@resvg/resvg-js": "^2.6.2",
+    "pptxgenjs": "^4.0.1",
+    "yaml": "^2.9.0"
   }
 }

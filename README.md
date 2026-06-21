@@ -54,12 +54,15 @@ visual-communication-skills/
 │   ├── domain-packs.md            # Opinionated starting sets by role/field
 │   ├── library-map.md             # The library mapped — crafted image + Mermaid
 │   ├── two-renderings-for-two-minds.md # Organic vs inorganic rendering — a principle
+│   ├── diagram-as-data.md         # One YAML → Mermaid · SVG/PNG · editable PowerPoint
 │   └── vision-and-roadmap.md      # What this is, and what's done / coming
 ├── HANDOFF.md                     # Live state for resuming work across sessions
 ├── index.html                     # Web-readable landing page (open in a browser)
 ├── skills.json                    # Machine-readable manifest (for agents & tools)
 ├── assets/                        # Hand-crafted SVGs + rendered PNGs (organic renderings)
-├── scripts/                       # check-mermaid · check-links · build-manifest · render-images · package-skills
+├── diagrams/                      # Diagrams as data (YAML specs) + the build/ outputs
+├── lib/diagram/                   # The render engine: model · theme · renderers/
+├── scripts/                       # check-* · build-manifest · render-images · diagram · package-skills
 ├── web/                           # Optional live recommender (vanilla JS, no build)
 └── skills/
     ├── README.md                  # Full catalog (every skill, grouped, with status)
@@ -105,6 +108,19 @@ See **[`docs/using-with-an-ai-partner.md`](docs/using-with-an-ai-partner.md)** f
 For programmatic use, **[`skills.json`](skills.json)** is a machine-readable manifest of every skill (name, family, status, one-liner, description, path), generated from the skill frontmatter and kept in sync by CI. For a human, the same data drives an optional **[live recommender](web/)** (`web/index.html`) — open it from disk or serve the repo; no build step.
 
 And because each `SKILL.md` is already in the Agent Skills shape, you can **[install the library into Claude Code](docs/installing-as-agent-skills.md)** and have your agent reach for the right skill automatically — no edits required.
+
+---
+
+## Diagram as data — one source, many renderings
+
+A diagram here can be **data, not a drawing**. Author it once as a YAML spec and render it to Mermaid (for machines), a crafted SVG/PNG (for the human eye), and an **editable PowerPoint deck** (native shapes you can drag) — all from one source, themed by **persona** (executive / engineer / …) and **objective**. Adding a new output format is one entry in a registry.
+
+```sh
+npm run diagram -- diagrams/library-map.yaml --format all
+npm run diagram -- diagrams/library-map.yaml --persona executive --format pptx
+```
+
+See **[`docs/diagram-as-data.md`](docs/diagram-as-data.md)**. This is the [two-renderings principle](docs/two-renderings-for-two-minds.md) generalized — serve every kind of mind from one truth.
 
 ---
 

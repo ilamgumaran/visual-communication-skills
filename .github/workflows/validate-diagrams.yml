@@ -1,0 +1,26 @@
+name: Validate diagrams
+
+# Renders every ```mermaid block in the repo's Markdown so a broken diagram
+# fails the build, exactly as CONTRIBUTING.md promises.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  mermaid:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install mermaid-cli
+        run: npm install -g @mermaid-js/mermaid-cli
+
+      - name: Render and validate all Mermaid diagrams
+        run: node scripts/check-mermaid.mjs

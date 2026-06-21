@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual Communication Skills</title>
+<meta name="description" content="A modular, composable library of skills for drawing and presentations. Select what you need; a recommendation engine routes you by need. A sibling of the HIO framework.">
+<style>
+  :root{
+    --ink:#1a1a1a; --muted:#5b5b5b; --line:#e6e6e6;
+    --bg:#fbfbf9; --card:#ffffff; --accent:#1f6feb; --accent-soft:#eaf1fd;
+    --max:760px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+  }
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 22px}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  header{padding:72px 0 28px}
+  .eyebrow{font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 14px}
+  h1{font-size:clamp(30px,6vw,46px); line-height:1.1; margin:0 0 18px; letter-spacing:-.02em}
+  .lede{font-size:20px; color:var(--ink); margin:0 0 10px}
+  .sub{font-size:17px; color:var(--muted); margin:0 0 28px}
+  .cta{
+    display:inline-block; background:var(--accent); color:#fff; font-weight:600;
+    padding:12px 20px; border-radius:8px; margin:6px 8px 6px 0;
+  }
+  .cta:hover{text-decoration:none; filter:brightness(.94)}
+  .cta.ghost{background:var(--accent-soft); color:var(--accent)}
+  section{padding:30px 0; border-top:1px solid var(--line)}
+  h2{font-size:14px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 18px}
+  .one{font-size:21px; line-height:1.5; margin:0}
+  .one b{background:var(--accent-soft); padding:.05em .25em; border-radius:4px}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px}
+  .card h3{margin:0 0 4px; font-size:16px}
+  .card p{margin:0; color:var(--muted); font-size:15px}
+  ol.steps{margin:0; padding-left:20px}
+  ol.steps li{margin:0 0 10px}
+  .principles{list-style:none; margin:0; padding:0}
+  .principles li{padding:10px 0; border-bottom:1px solid var(--line); color:var(--muted)}
+  .principles li:last-child{border-bottom:0}
+  .principles b{color:var(--ink)}
+  footer{padding:34px 0 70px; color:var(--muted); font-size:14px}
+  .repo-note{font-size:14px; color:var(--muted); margin-top:18px}
+  code{background:#f1f1ee; padding:.08em .35em; border-radius:4px; font-size:.92em}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="eyebrow">A sibling of the HIO framework</p>
+    <h1>Visual Communication Skills</h1>
+    <p class="lede">A modular, composable library for drawing and presentations — every form of visual communication, from a napkin sketch to a board-level deck.</p>
+    <p class="sub">You don't read it cover to cover. You arrive with a need, and it hands you the few skills that fit — and tells you why those and not others.</p>
+    <a class="cta" href="recommend/recommendation-engine.md">Get a recommendation →</a>
+    <a class="cta ghost" href="examples/">See it in motion</a>
+  </header>
+
+  <section>
+    <h2>The one idea</h2>
+    <p class="one">A visual is not finished when it is drawn. It is finished when <b>the message lands in another mind.</b> Every skill here is bent toward that test.</p>
+  </section>
+
+  <section>
+    <h2>Five families</h2>
+    <div class="grid">
+      <a class="card" href="skills/foundations/"><h3>Foundations</h3><p>Why does this look right or wrong? Hierarchy, layout, type, color, accessibility — under everything else.</p></a>
+      <a class="card" href="skills/diagramming/"><h3>Diagramming</h3><p>How is this structured, how does it flow? Flowcharts, architecture, sequence, ER, diagrams-as-code.</p></a>
+      <a class="card" href="skills/data-visualization/"><h3>Data visualization</h3><p>What do these numbers mean? Chart choice, data storytelling, dashboards, infographics.</p></a>
+      <a class="card" href="skills/presentations/"><h3>Presentations</h3><p>How do I take an audience somewhere? Narrative, slide design, executive brief, delivery.</p></a>
+      <a class="card" href="skills/drawing/"><h3>Drawing</h3><p>How do I get the idea out of my head, fast? Wireframing, sketchnoting, UI mockups.</p></a>
+      <a class="card" href="skills/README.md"><h3>The full catalog →</h3><p>23 authored skills, grouped and cross-linked, with an authoring template.</p></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to use it</h2>
+    <ol class="steps">
+      <li><b>Answer three questions:</b> who's the audience, what's the one takeaway, and where will it be seen?</li>
+      <li><b>Get a recommendation,</b> don't browse — the <a href="recommend/recommendation-engine.md">engine</a> routes your need to 2–4 skills, with reasons.</li>
+      <li><b>Take few skills, go deep.</b> Real work composes three to five; the rest stays quiet until your need changes.</li>
+      <li><b>Measure the landing,</b> not the looks. "Did they get it?" is the only success metric that counts.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Why it's shaped this way</h2>
+    <ul class="principles">
+      <li><b>Select what you need.</b> Small, composable skills — not a course to complete.</li>
+      <li><b>Recommend, don't prescribe.</b> Options with tradeoffs; the reasoning travels so you can overrule it well.</li>
+      <li><b>Win-win-win.</b> Each skill teaches a transferable principle, so you grow — not just the artifact.</li>
+      <li><b>Asymmetry is the invitation.</b> Every skill names what a human brings and what an AI partner brings.</li>
+    </ul>
+    <p class="repo-note">These come from the <a href="https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid">HIO framework</a>. You don't need HIO to use any skill — but if you're curious, start with <a href="docs/philosophy.md">the philosophy</a>.</p>
+  </section>
+
+  <section>
+    <h2>Built with an AI partner</h2>
+    <p class="one" style="font-size:18px">This library doubles as <b>Agent Skills</b>: point an agent at the repo, describe your need, and it runs the same recommend → compose → produce loop a person would. See <a href="docs/using-with-an-ai-partner.md">using it with an AI partner</a>.</p>
+  </section>
+
+  <footer>
+    <p>Open source under the <a href="LICENSE">MIT license</a> · <a href="https://github.com/ilamgumaran/visual-communication-skills">View on GitHub</a> · <a href="CONTRIBUTING.md">Contribute a skill</a></p>
+    <p>A sibling of the Harmonized Intelligence Orchestration (HIO) framework.</p>
+  </footer>
+
+</div>
+</body>
+</html>

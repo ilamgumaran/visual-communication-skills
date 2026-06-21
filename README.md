@@ -1,6 +1,7 @@
 # Visual Communication Skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Validate diagrams](https://github.com/ilamgumaran/visual-communication-skills/actions/workflows/validate-diagrams.yml/badge.svg)](https://github.com/ilamgumaran/visual-communication-skills/actions/workflows/validate-diagrams.yml)
 
 A **modular, composable library of skills for drawing and presentations** — every form of visual communication, from a back-of-napkin sketch to a board-level deck, from an architecture diagram to a data story.
 
@@ -46,6 +47,8 @@ visual-communication-skills/
 │   ├── using-with-an-ai-partner.md # The recommend→compose→produce loop with an agent
 │   └── vision-and-roadmap.md      # What this is, and what's done / coming
 ├── HANDOFF.md                     # Live state for resuming work across sessions
+├── index.html                     # Web-readable landing page (open in a browser)
+├── scripts/check-mermaid.mjs      # Local + CI render-check for every Mermaid block
 └── skills/
     ├── README.md                  # Full catalog (every skill, grouped, with status)
     ├── foundations/               # Cross-cutting — used by almost everything

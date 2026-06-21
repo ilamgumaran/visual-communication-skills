@@ -15,7 +15,7 @@ A new skill earns its place when it answers a *recurring need* that no existing 
    - the [catalog](skills/README.md),
    - the [recommendation engine](recommend/recommendation-engine.md) (which row/need routes to it),
    - the **Compose with** sections of related skills.
-4. If you ship a diagram, prefer [diagrams-as-code](skills/diagramming/diagrams-as-code/) (Mermaid) so it's versionable, and verify it renders.
+4. If you ship a diagram, prefer [diagrams-as-code](skills/diagramming/diagrams-as-code/) (Mermaid) so it's versionable. CI renders **every** ```mermaid block on push and PR (see [`.github/workflows/validate-diagrams.yml`](.github/workflows/validate-diagrams.yml)); a broken diagram fails the build. Check yours locally first with `node scripts/check-mermaid.mjs` (needs `npm install -g @mermaid-js/mermaid-cli`).
 
 ## Promoting a `planned` skill to `authored`
 

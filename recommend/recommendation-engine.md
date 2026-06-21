@@ -54,6 +54,7 @@ Hold those three. Now find your need.
 | Data-heavy presentation | narrative-structure → [data-storytelling](../skills/data-visualization/data-storytelling/) → slide-design | |
 | My slides are walls of text | **[slide-design](../skills/presentations/slide-design/)** | One idea per slide; headline = takeaway |
 | I have good slides but freeze on stage | **[delivery-and-speaker-notes](../skills/presentations/delivery-and-speaker-notes/)** | |
+| It must work on **one page/poster with no presenter** | **[poster-and-onepager](../skills/presentations/poster-and-onepager/)** | Standalone surface; must land on skim *and* reward a read |
 
 *Underlying foundations:* [typography](../skills/foundations/typography/), [layout-and-grids](../skills/foundations/layout-and-grids/), [visual-hierarchy](../skills/foundations/visual-hierarchy/).
 
@@ -64,6 +65,7 @@ Hold those three. Now find your need.
 | Designing a screen / app flow | **[wireframing](../skills/drawing/wireframing/)** | Low-fidelity on purpose — decide structure before pixels |
 | Taking visual notes / capturing a talk | **[sketchnoting](../skills/drawing/sketchnoting/)** | Drawing to *think* and remember, not to be pretty |
 | Explaining a concept on a whiteboard | sketchnoting → choosing-a-diagram | |
+| An abstract idea needs a **picture/metaphor to click** | **[freehand-illustration](../skills/drawing/freehand-illustration/)** | The right metaphor does the explaining (map unfamiliar → familiar) |
 | I "can't draw" | **sketchnoting** (start here) | It teaches the 5 shapes that draw anything |
 
 *Underlying foundations:* [visual-hierarchy](../skills/foundations/visual-hierarchy/), [layout-and-grids](../skills/foundations/layout-and-grids/).

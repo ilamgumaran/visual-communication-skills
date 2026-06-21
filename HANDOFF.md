@@ -6,7 +6,7 @@
 
 ## Where we are (as of the handoff)
 
-- This repository, **`visual-communication-skills`**, was built as a sibling of the [HIO framework](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid). It is **complete and usable**: a recommendation engine, 23 authored skills across all five families, 4 worked examples, and supporting docs.
+- This repository, **`visual-communication-skills`**, was built as a sibling of the [HIO framework](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid). It is **complete and usable**: a recommendation engine, 25 authored skills (100% of the catalog) across all five families, 5 worked examples, CI diagram validation, a web page, and supporting docs.
 - All work lives on **`main`**. There is no feature branch — by the user's instruction, everything stays on `main` for this new repo.
 - The companion artifact — *the experience of building this* — was written as an essay and **already pushed** to the HIO repo (`thought-org-with-human-ai-hybrid`, file `essays/building-the-visual-skills-library.md`), with `open-threads.md` thread #3 marked as attempted. That half is done.
 
@@ -18,9 +18,9 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 
 - Spine: README, CLAUDE.md, LICENSE, CONTRIBUTING, philosophy, how-to-choose, composition, vision-and-roadmap
 - Recommendation engine (`recommend/recommendation-engine.md`) — the front door
-- 23 authored skills (foundations 5, diagramming 7, data-viz 4, presentations 4, drawing 3)
-- 2 planned, catalog-only (poster-and-onepager, freehand-illustration)
-- 4 worked examples spanning all five families
+- 25 authored skills — full catalog coverage (foundations 5, diagramming 7, data-viz 4, presentations 5, drawing 4)
+- 5 worked examples spanning all five families
+- CI Mermaid render-check; web-readable index.html
 - Catalog + template; everything cross-linked
 
 ## What's next ▶ (see roadmap for the full list)
@@ -30,7 +30,8 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 3. ~~"Using with an AI partner" guide~~ ✅ **Done** (`docs/using-with-an-ai-partner.md`).
 4. ~~CI render-check for Mermaid~~ ✅ **Done** (`scripts/check-mermaid.mjs` + workflow).
 5. ~~Web-readable `index.html`~~ ✅ **Done**.
-6. **Next up:** the two remaining catalog-only skills — `poster-and-onepager`, `freehand-illustration` — then domain bundles / rendered diagram images (see roadmap).
+6. ~~The two remaining catalog skills (`poster-and-onepager`, `freehand-illustration`)~~ ✅ **Done — catalog is now 100% authored.**
+7. **Next up (longer-term, optional):** domain bundles (platform eng, research, product); committed rendered diagram images; a "how to test that it landed" practice page. None is required — the library is a complete v1.
 
 ## How to work here (the soul, not just the mechanics)
 

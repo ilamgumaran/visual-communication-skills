@@ -2,7 +2,7 @@
 
 Every skill in the library, grouped by family. **This is the index, not the front door** — if you don't already know what you need, use the [recommendation engine](../recommend/recommendation-engine.md) instead. It meets you at your need; this catalog assumes you already know it.
 
-**Status:** `authored` = ready to use · `planned` = scaffolded, contributions welcome (see [`_template/SKILL.md`](_template/SKILL.md)).
+**Status:** `authored` = ready to use · `planned` = scaffolded, contributions welcome (see [`_template/SKILL.md`](_template/SKILL.md)). *Every skill currently in the catalog is authored — the `planned` status remains for future additions.*
 
 ---
 
@@ -47,7 +47,7 @@ Used by almost every other skill. When "something looks off," it's usually here.
 | [slide-design](presentations/slide-design/) | One idea per slide; headline = takeaway | authored |
 | [executive-brief](presentations/executive-brief/) | Answer-first for senior, time-poor audiences | authored |
 | [delivery-and-speaker-notes](presentations/delivery-and-speaker-notes/) | Speaking it so it lands live | authored |
-| poster-and-onepager | Dense single-surface communication | planned |
+| [poster-and-onepager](presentations/poster-and-onepager/) | Dense single-surface communication | authored |
 
 ## Drawing — freehand, UI, and visual thinking
 
@@ -56,7 +56,7 @@ Used by almost every other skill. When "something looks off," it's usually here.
 | [wireframing](drawing/wireframing/) | Low-fidelity UI structure before pixels | authored |
 | [sketchnoting](drawing/sketchnoting/) | Drawing to think and remember (no art skill needed) | authored |
 | [ui-mockups](drawing/ui-mockups/) | Higher-fidelity interface design | authored |
-| freehand-illustration | Custom illustration and visual metaphor | planned |
+| [freehand-illustration](drawing/freehand-illustration/) | Custom illustration and visual metaphor | authored |
 
 ---
 

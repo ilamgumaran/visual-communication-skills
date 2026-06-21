@@ -48,13 +48,12 @@ Ship and grow a public, modular library where:
 - [x] CONTRIBUTING guide
 - [x] CLAUDE.md (agent operating guide)
 
-**Skills — 23 authored, 2 planned (catalog-only)**
+**Skills — 25 authored (100% of the catalog)**
 - [x] Foundations (5): visual-hierarchy, layout-and-grids, typography, color-and-contrast, accessibility
 - [x] Diagramming (7): choosing-a-diagram, flowcharts, architecture-diagrams, sequence-diagrams, diagrams-as-code, entity-relationship, mind-maps-and-concept-maps
 - [x] Data visualization (4): choosing-a-chart, data-storytelling, dashboard-design, infographics
-- [x] Presentations (4): narrative-structure, slide-design, executive-brief, delivery-and-speaker-notes
-- [x] Drawing (3): wireframing, sketchnoting, ui-mockups
-- [ ] Planned (2, catalog-only): poster-and-onepager, freehand-illustration
+- [x] Presentations (5): narrative-structure, slide-design, executive-brief, delivery-and-speaker-notes, poster-and-onepager
+- [x] Drawing (4): wireframing, sketchnoting, ui-mockups, freehand-illustration
 
 **Worked examples — all five families represented**
 - [x] Explaining a system to new engineers (diagramming)
@@ -78,7 +77,7 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 4. ~~An "using with an AI partner" guide~~ ✅ **Done** (`docs/using-with-an-ai-partner.md`).
 
 ### Medium-term
-5. **Two more planned skills**: `poster-and-onepager` (dense single surface), `freehand-illustration` (visual metaphor). Add to catalog + engine.
+5. ~~Two more planned skills: `poster-and-onepager`, `freehand-illustration`~~ ✅ **Done** — the catalog is now 100% authored.
 6. ~~A web-readable `index.html`~~ ✅ **Done** (built to practice the foundations it teaches).
 
 ### Longer-term

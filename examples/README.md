@@ -10,7 +10,8 @@ Each example is honest about the **partnership**: where the human's judgment dro
 | [Turning churn data into a decision](turning-churn-data-into-a-decision.md) | "We have churn numbers but leadership won't act" | Data viz + Presentations |
 | [A boardroom funding ask](a-boardroom-funding-ask.md) | "15 minutes with the board to ask for headcount" | Presentations + Data viz |
 | [Wireframing a feature screen](wireframing-a-feature-screen.md) | "Design jumps to colors before we agree the layout" | Drawing + Foundations + Diagramming |
+| [A polish pass on a tired slide](a-polish-pass-on-a-tired-slide.md) | "My manager said it 'looks amateur' and I don't know why" | Foundations (all five) |
 
-Together these four span all five families — every family appears in at least one example.
+Together these span all five families — every family appears in at least one example, and the polish pass walks the foundations end to end.
 
 Read one. Then go to the [recommendation engine](../recommend/recommendation-engine.md) with your own need.

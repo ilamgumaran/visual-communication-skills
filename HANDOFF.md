@@ -26,9 +26,9 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 ## What's next ▶ (see roadmap for the full list)
 
 1. ~~Promote planned stubs to authored~~ ✅ **Done** (entity-relationship, infographics, ui-mockups, mind-maps-and-concept-maps).
-2. **Foundations "polish pass" worked example** (the "make this look professional" need, end to end). ← next up
-3. **"Using with an AI partner" guide** — the recommendation→compose→produce loop end to end.
-4. **CI render-check for Mermaid** so broken diagrams fail the build.
+2. ~~Foundations "polish pass" worked example~~ ✅ **Done** (`examples/a-polish-pass-on-a-tired-slide.md`).
+3. ~~"Using with an AI partner" guide~~ ✅ **Done** (`docs/using-with-an-ai-partner.md`).
+4. **CI render-check for Mermaid** so broken diagrams fail the build. ← next up
 5. Medium-term: `poster-and-onepager` & `freehand-illustration` skills, a web-readable `index.html`.
 
 ## How to work here (the soul, not just the mechanics)

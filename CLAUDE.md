@@ -38,6 +38,7 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 | Philosophy / HIO grounding | `docs/philosophy.md` |
 | How recommendation logic works | `docs/how-to-choose.md` |
 | Composing skills into deliverables | `docs/composition.md` |
+| Using the library with an AI partner | `docs/using-with-an-ai-partner.md` |
 | Contributing / adding a skill | `CONTRIBUTING.md` |
 | Worked examples | `examples/` |
 | Full skill catalog | `skills/README.md` |

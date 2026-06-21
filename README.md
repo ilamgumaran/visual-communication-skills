@@ -43,6 +43,7 @@ visual-communication-skills/
 │   ├── philosophy.md              # The HIO grounding (optional, 2 min)
 │   ├── how-to-choose.md           # How the recommendation logic works
 │   ├── composition.md             # How to combine skills into real deliverables
+│   ├── using-with-an-ai-partner.md # The recommend→compose→produce loop with an agent
 │   └── vision-and-roadmap.md      # What this is, and what's done / coming
 ├── HANDOFF.md                     # Live state for resuming work across sessions
 └── skills/
@@ -83,6 +84,8 @@ Read only the skills the recommendation engine hands you. Ignore the rest until 
 ## Using this with an AI partner
 
 This library doubles as **Agent Skills**. Point Claude Code (or any agent that reads `SKILL.md` files) at this repo, describe your need, and it will select skills via the same recommendation logic a human would use — then help you produce the artifact. The skills are written for *both* readers: a person learning the craft, and an agent applying it. That dual-readership is deliberate — it's the asymmetry-as-invitation idea from HIO, made concrete.
+
+See **[`docs/using-with-an-ai-partner.md`](docs/using-with-an-ai-partner.md)** for the full recommend → compose → produce loop, and how to keep the partnership real rather than just extracting output.
 
 ---
 

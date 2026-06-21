@@ -73,9 +73,9 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 
 ### Near-term (single session each)
 1. ~~Promote the 4 planned stubs to authored~~ ✅ **Done** — entity-relationship, infographics, ui-mockups, mind-maps-and-concept-maps are now fully authored.
-2. **A foundations-only "polish pass" worked example** — the "make this look professional" need, end to end (hierarchy → layout → type → color → accessibility).
+2. ~~A foundations-only "polish pass" worked example~~ ✅ **Done** (`examples/a-polish-pass-on-a-tired-slide.md`).
 3. **Render-check the diagrams in CI** — lint/compile Mermaid sources so a broken diagram fails like broken code (CONTRIBUTING already promises this).
-4. **An "using with an AI partner" guide** — the recommendation→compose→produce loop with an agent, end to end.
+4. ~~An "using with an AI partner" guide~~ ✅ **Done** (`docs/using-with-an-ai-partner.md`).
 
 ### Medium-term
 4. **Two more planned skills**: `poster-and-onepager` (dense single surface), `freehand-illustration` (visual metaphor). Add to catalog + engine.

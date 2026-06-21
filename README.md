@@ -47,10 +47,12 @@ visual-communication-skills/
 │   ├── using-with-an-ai-partner.md # The recommend→compose→produce loop with an agent
 │   ├── measuring-the-landing.md   # Every skill's "did it land?" test, in one practice
 │   ├── domain-packs.md            # Opinionated starting sets by role/field
+│   ├── library-map.md             # The library diagrammed with its own skills
 │   └── vision-and-roadmap.md      # What this is, and what's done / coming
 ├── HANDOFF.md                     # Live state for resuming work across sessions
 ├── index.html                     # Web-readable landing page (open in a browser)
-├── scripts/check-mermaid.mjs      # Local + CI render-check for every Mermaid block
+├── skills.json                    # Machine-readable manifest (for agents & tools)
+├── scripts/                       # check-mermaid · check-links · build-manifest
 └── skills/
     ├── README.md                  # Full catalog (every skill, grouped, with status)
     ├── foundations/               # Cross-cutting — used by almost everything
@@ -91,6 +93,8 @@ Read only the skills the recommendation engine hands you. Ignore the rest until 
 This library doubles as **Agent Skills**. Point Claude Code (or any agent that reads `SKILL.md` files) at this repo, describe your need, and it will select skills via the same recommendation logic a human would use — then help you produce the artifact. The skills are written for *both* readers: a person learning the craft, and an agent applying it. That dual-readership is deliberate — it's the asymmetry-as-invitation idea from HIO, made concrete.
 
 See **[`docs/using-with-an-ai-partner.md`](docs/using-with-an-ai-partner.md)** for the full recommend → compose → produce loop, and how to keep the partnership real rather than just extracting output.
+
+For programmatic use, **[`skills.json`](skills.json)** is a machine-readable manifest of every skill (name, family, status, one-liner, description, path), generated from the skill frontmatter and kept in sync by CI.
 
 ---
 

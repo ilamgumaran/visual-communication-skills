@@ -20,8 +20,9 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 - Recommendation engine (`recommend/recommendation-engine.md`) — the front door
 - 25 authored skills — full catalog coverage (foundations 5, diagramming 7, data-viz 4, presentations 5, drawing 4)
 - 5 worked examples spanning all five families
-- CI Mermaid render-check; web-readable index.html
-- Catalog + template; everything cross-linked
+- 7 docs incl. measuring-the-landing, domain-packs, library-map (self-map), using-with-an-ai-partner
+- Machine-readable `skills.json` manifest; integrity CI (links + registration + manifest sync) + Mermaid render-check
+- Web-readable index.html; catalog + template; everything cross-linked
 
 ## What's next ▶ (see roadmap for the full list)
 

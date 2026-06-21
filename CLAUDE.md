@@ -41,6 +41,8 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 | Using the library with an AI partner | `docs/using-with-an-ai-partner.md` |
 | Measuring the landing (every skill's test) | `docs/measuring-the-landing.md` |
 | Domain packs (starting sets by role) | `docs/domain-packs.md` |
+| The library, mapped (self-map diagram) | `docs/library-map.md` |
+| Machine-readable manifest | `skills.json` (generated — `node scripts/build-manifest.mjs`) |
 | Contributing / adding a skill | `CONTRIBUTING.md` |
 | Worked examples | `examples/` |
 | Full skill catalog | `skills/README.md` |

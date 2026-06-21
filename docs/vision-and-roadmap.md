@@ -85,6 +85,12 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 8. ~~A measurement note — how to test "did it land?"~~ ✅ **Done** (`docs/measuring-the-landing.md`).
 9. ~~Domain packs — opinionated bundles by field~~ ✅ **Done** (`docs/domain-packs.md`).
 
+### Infrastructure (added — the library as a trustworthy, toolable system)
+- [x] **Machine-readable manifest** `skills.json`, generated from frontmatter (`scripts/build-manifest.mjs`).
+- [x] **Integrity CI** — `scripts/check-links.mjs` validates every internal link and that every skill is registered; manifest sync is enforced; Mermaid render-check runs alongside.
+- [x] **Self-map** `docs/library-map.md` — the library diagrammed with its own skills.
+- [ ] *Open idea (needs a direction call):* a live, interactive recommender in `index.html` (would add client-side JS to the repo).
+
 ### Explicitly *not* doing (and why)
 - **A monolithic "drawing course."** Antithetical to select-what-you-need.
 - **Tool-specific tutorials** (how to click in Figma/PowerPoint). The library teaches transferable craft; tools change.

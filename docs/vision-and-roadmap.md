@@ -82,8 +82,8 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 
 ### Longer-term
 7. **Rendered diagram images** committed alongside sources for non-Markdown viewers.
-8. **A measurement note** — how to actually test "did it land?" (the 3-second test, the headline-only pass, etc.) gathered into one practice page.
-9. **Domain packs** — opinionated bundles for specific fields (platform engineering, research, product), mirroring HIO's domain extension points.
+8. ~~A measurement note — how to test "did it land?"~~ ✅ **Done** (`docs/measuring-the-landing.md`).
+9. ~~Domain packs — opinionated bundles by field~~ ✅ **Done** (`docs/domain-packs.md`).
 
 ### Explicitly *not* doing (and why)
 - **A monolithic "drawing course."** Antithetical to select-what-you-need.

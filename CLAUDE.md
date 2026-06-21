@@ -39,6 +39,8 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 | How recommendation logic works | `docs/how-to-choose.md` |
 | Composing skills into deliverables | `docs/composition.md` |
 | Using the library with an AI partner | `docs/using-with-an-ai-partner.md` |
+| Measuring the landing (every skill's test) | `docs/measuring-the-landing.md` |
+| Domain packs (starting sets by role) | `docs/domain-packs.md` |
 | Contributing / adding a skill | `CONTRIBUTING.md` |
 | Worked examples | `examples/` |
 | Full skill catalog | `skills/README.md` |

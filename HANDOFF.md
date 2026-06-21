@@ -31,7 +31,8 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 4. ~~CI render-check for Mermaid~~ ✅ **Done** (`scripts/check-mermaid.mjs` + workflow).
 5. ~~Web-readable `index.html`~~ ✅ **Done**.
 6. ~~The two remaining catalog skills (`poster-and-onepager`, `freehand-illustration`)~~ ✅ **Done — catalog is now 100% authored.**
-7. **Next up (longer-term, optional):** domain bundles (platform eng, research, product); committed rendered diagram images; a "how to test that it landed" practice page. None is required — the library is a complete v1.
+7. ~~Domain packs; "how to test it landed" practice page~~ ✅ **Done** (`docs/domain-packs.md`, `docs/measuring-the-landing.md`).
+8. **Next up (optional):** committed rendered diagram images for non-Markdown viewers. Otherwise the library is a complete, polished v1 — nothing else is required.
 
 ## How to work here (the soul, not just the mechanics)
 

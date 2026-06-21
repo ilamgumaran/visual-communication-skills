@@ -45,6 +45,8 @@ visual-communication-skills/
 │   ├── how-to-choose.md           # How the recommendation logic works
 │   ├── composition.md             # How to combine skills into real deliverables
 │   ├── using-with-an-ai-partner.md # The recommend→compose→produce loop with an agent
+│   ├── measuring-the-landing.md   # Every skill's "did it land?" test, in one practice
+│   ├── domain-packs.md            # Opinionated starting sets by role/field
 │   └── vision-and-roadmap.md      # What this is, and what's done / coming
 ├── HANDOFF.md                     # Live state for resuming work across sessions
 ├── index.html                     # Web-readable landing page (open in a browser)

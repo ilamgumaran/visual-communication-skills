@@ -18,6 +18,8 @@ Before any skill, lock these down. Most weak visuals fail here, not in execution
 
 Hold those three. Now find your need.
 
+> **Prefer to start from your role?** The [domain packs](../docs/domain-packs.md) give opinionated starting sets for engineers, data/ML, PMs, researchers, leaders, and designers. And whatever you build, [measuring the landing](../docs/measuring-the-landing.md) is how you know it worked.
+
 ---
 
 ## Step 2 — Find your need

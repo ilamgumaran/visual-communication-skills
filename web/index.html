@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Skill Recommender · Visual Communication Skills</title>
+<!--
+  Optional, self-contained interactive front door for the library. It is kept in
+  /web on purpose: the core library stays pure Markdown + docs, and this demo is
+  clearly separate. No build step, no dependencies — data comes from
+  skills-data.js (generated from the same frontmatter as skills.json), so it runs
+  when opened straight from disk (file://).
+
+  The page also tries to *practice what the library preaches*: one clear hierarchy
+  (one H1, obvious primary action), contrast ≥ 4.5:1, family tags that survive
+  grayscale (they carry a text label, never color alone), real <button>/<a>
+  elements for keyboard use, and motion that respects prefers-reduced-motion.
+-->
+<style>
+  :root {
+    --ink: #15181d;
+    --muted: #555b66;
+    --line: #d9dde3;
+    --bg: #fbfcfd;
+    --card: #ffffff;
+    --accent: #1f4ed8;        /* 7.0:1 on white */
+    --accent-ink: #ffffff;
+    --focus: #0a3cc4;
+    --radius: 10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #eef1f5; --muted: #aab2bf; --line: #333a45;
+      --bg: #14171c; --card: #1c2129; --accent: #7aa2ff; --accent-ink: #0b0e13; --focus: #aac4ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 2.2rem 1.2rem 4rem; }
+  header p.kicker { margin: 0 0 .3rem; color: var(--accent); font-weight: 600; letter-spacing: .02em; text-transform: uppercase; font-size: .78rem; }
+  h1 { font-size: clamp(1.7rem, 4.5vw, 2.5rem); line-height: 1.1; margin: 0 0 .5rem; letter-spacing: -0.01em; }
+  header > p.lede { color: var(--muted); font-size: 1.06rem; max-width: 60ch; margin: 0 0 1.6rem; }
+  h2 { font-size: 1.05rem; margin: 2rem 0 .8rem; }
+  .controls { display: grid; gap: 1.2rem; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  legend { padding: 0; font-weight: 600; margin-bottom: .6rem; }
+  .needs { display: flex; flex-wrap: wrap; gap: .55rem; }
+  .need {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: .55rem .85rem; border-radius: 999px; cursor: pointer; font: inherit;
+    transition: background .12s ease, border-color .12s ease, transform .12s ease;
+  }
+  .need:hover { border-color: var(--accent); }
+  .need[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .search { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+  .search label { font-weight: 600; }
+  .search input {
+    flex: 1 1 240px; min-width: 0; padding: .6rem .75rem; font: inherit;
+    border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink);
+  }
+  button.link {
+    background: none; border: 0; color: var(--accent); font: inherit; cursor: pointer; padding: .3rem; text-decoration: underline;
+  }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+
+  #summary { margin: 1.8rem 0 .4rem; font-weight: 600; }
+  #summary .hint { font-weight: 400; color: var(--muted); }
+  .grid { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); }
+  .skill {
+    display: flex; flex-direction: column; gap: .45rem; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: .9rem 1rem; transition: border-color .12s ease, transform .12s ease;
+  }
+  .skill:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .skill .name { font-weight: 700; font-size: 1.02rem; }
+  .skill .tag { color: var(--muted); font-size: .9rem; }
+  .chip {
+    align-self: flex-start; font-size: .72rem; font-weight: 700; letter-spacing: .02em;
+    padding: .12rem .5rem; border-radius: 6px; border: 1px solid var(--line); text-transform: uppercase;
+  }
+  /* Family tints — always paired with the text label, so the page survives grayscale. */
+  .chip.foundations        { background: #eef0f3; color: #2a2f37; }
+  .chip.diagramming        { background: #e7eefc; color: #163a86; }
+  .chip.data-visualization { background: #e7f6ee; color: #14512f; }
+  .chip.presentations      { background: #fdf0e3; color: #7a3d05; }
+  .chip.drawing            { background: #f3eafc; color: #4a1d80; }
+  @media (prefers-color-scheme: dark) {
+    .chip { border-color: #3a414c; }
+    .chip.foundations        { background: #272c34; color: #d7dbe2; }
+    .chip.diagramming        { background: #1b2a4d; color: #bcd0ff; }
+    .chip.data-visualization { background: #16331f; color: #b9e6c8; }
+    .chip.presentations      { background: #3a2710; color: #f3cfa0; }
+    .chip.drawing            { background: #2c1d44; color: #d9c2f5; }
+  }
+  footer { margin-top: 3rem; border-top: 1px solid var(--line); padding-top: 1.2rem; color: var(--muted); font-size: .92rem; }
+  footer a { color: var(--accent); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Visual Communication Skills</p>
+    <h1>Don't browse the catalog. Get a recommendation.</h1>
+    <p class="lede">Tell the library what you're trying to do — it points you at the few skills that fit. This is an optional interactive front door; the library itself is plain Markdown you can read anywhere.</p>
+  </header>
+
+  <div class="controls">
+    <fieldset>
+      <legend>What do you need to do?</legend>
+      <div class="needs" id="needs" role="group" aria-label="Pick what you need to do"></div>
+    </fieldset>
+
+    <div class="search">
+      <label for="q">…or search all skills:</label>
+      <input id="q" type="search" placeholder="e.g. architecture, deck, churn, color" autocomplete="off" />
+      <button class="link" id="clear" type="button">Clear</button>
+    </div>
+  </div>
+
+  <p id="summary"></p>
+  <div class="grid" id="results" aria-live="polite"></div>
+
+  <footer>
+    <p><strong>The foundations underlie everything.</strong> Whatever this recommends, the five foundations skills (hierarchy, layout, type, color, accessibility) make it look intentional — and the only finish line is <em>did it land in another mind?</em></p>
+    <p>Full catalog &amp; docs: <a href="../README.md">README</a> · <a href="../skills/README.md">catalog</a> · <a href="../recommend/recommendation-engine.md">recommendation engine</a> · <a href="../docs/measuring-the-landing.md">measuring the landing</a>. Data: <a href="../skills.json">skills.json</a>.</p>
+  </footer>
+</div>
+
+<script src="skills-data.js"></script>
+<script>
+  // Curated need → skills map (mirrors recommend/recommendation-engine.md, in priority order).
+  const NEEDS = [
+    { id: "explain-system", label: "Explain how a system works",
+      blurb: "Structure and flow — pick the diagram, then draw it.",
+      skills: ["choosing-a-diagram","architecture-diagrams","flowcharts","sequence-diagrams","entity-relationship","diagrams-as-code"] },
+    { id: "show-data", label: "Show what numbers mean",
+      blurb: "Find the one insight, then choose the chart that reveals it.",
+      skills: ["choosing-a-chart","data-storytelling","dashboard-design","infographics"] },
+    { id: "persuade", label: "Persuade or align an audience",
+      blurb: "Build the argument first; the slides serve it.",
+      skills: ["narrative-structure","slide-design","executive-brief","delivery-and-speaker-notes"] },
+    { id: "interface", label: "Design or sketch an interface",
+      blurb: "Validate structure low-fi before investing in pixels.",
+      skills: ["wireframing","ui-mockups"] },
+    { id: "by-hand", label: "Think or explain by hand",
+      blurb: "Get the idea out of your head, fast — and make it stick.",
+      skills: ["sketchnoting","mind-maps-and-concept-maps","freehand-illustration"] },
+    { id: "standalone", label: "Make a standalone visual",
+      blurb: "Lands on the skim and rewards the read — both, or it fails.",
+      skills: ["poster-and-onepager","infographics"] },
+    { id: "look-right", label: "Make it look intentional",
+      blurb: "The craft underneath everything else.",
+      skills: ["visual-hierarchy","layout-and-grids","typography","color-and-contrast","accessibility"] },
+  ];
+
+  const DATA = (window.SKILLS && window.SKILLS.skills) || [];
+  const byName = Object.fromEntries(DATA.map(s => [s.name, s]));
+  const linkFor = s => "../" + s.path;                 // -> ../skills/<family>/<name>/SKILL.md
+  const titleCase = n => n.replace(/-/g, " ");
+
+  const needsEl = document.getElementById("needs");
+  const resultsEl = document.getElementById("results");
+  const summaryEl = document.getElementById("summary");
+  const qEl = document.getElementById("q");
+  let activeNeed = null;
+
+  NEEDS.forEach(need => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "need";
+    b.textContent = need.label;
+    b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => selectNeed(need.id));
+    needsEl.appendChild(b);
+  });
+
+  function card(s) {
+    const a = document.createElement("a");
+    a.className = "skill";
+    a.href = linkFor(s);
+    a.innerHTML =
+      '<span class="chip ' + s.family + '">' + s.family.replace(/-/g, " ") + '</span>' +
+      '<span class="name">' + titleCase(s.name) + '</span>' +
+      '<span class="tag">' + (s.tagline || s.description || "") + '</span>';
+    return a;
+  }
+
+  function render(list, summaryHtml) {
+    resultsEl.innerHTML = "";
+    list.forEach(s => s && resultsEl.appendChild(card(s)));
+    summaryEl.innerHTML = summaryHtml;
+  }
+
+  function selectNeed(id) {
+    activeNeed = id;
+    qEl.value = "";
+    [...needsEl.children].forEach(b => b.setAttribute("aria-pressed", "false"));
+    const need = NEEDS.find(n => n.id === id);
+    const idx = NEEDS.findIndex(n => n.id === id);
+    needsEl.children[idx].setAttribute("aria-pressed", "true");
+    const skills = need.skills.map(n => byName[n]).filter(Boolean);
+    render(skills, "<span>" + need.blurb + "</span> <span class='hint'>— start at the top.</span>");
+  }
+
+  function search(q) {
+    activeNeed = null;
+    [...needsEl.children].forEach(b => b.setAttribute("aria-pressed", "false"));
+    const t = q.trim().toLowerCase();
+    if (!t) { showStart(); return; }
+    const hits = DATA.filter(s =>
+      (s.name + " " + s.family + " " + (s.tagline || "") + " " + (s.description || "")).toLowerCase().includes(t)
+    );
+    render(hits, hits.length
+      ? "<span>" + hits.length + " skill" + (hits.length > 1 ? "s" : "") + " match “" + q + "”.</span>"
+      : "<span>No matches for “" + q + "”.</span> <span class='hint'>Try a need above, or a broader word.</span>");
+  }
+
+  function showStart() {
+    render([], "<span class='hint'>Pick what you need above, or search — the library will recommend, not make you browse all " + DATA.length + ".</span>");
+  }
+
+  qEl.addEventListener("input", e => search(e.target.value));
+  document.getElementById("clear").addEventListener("click", () => { qEl.value = ""; showStart(); qEl.focus(); });
+
+  if (!DATA.length) {
+    summaryEl.textContent = "Could not load skill data (skills-data.js). Regenerate with: node scripts/build-manifest.mjs";
+  } else {
+    showStart();
+  }
+</script>
+</body>
+</html>

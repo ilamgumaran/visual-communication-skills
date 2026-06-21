@@ -22,7 +22,8 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 - 5 worked examples spanning all five families
 - 7 docs incl. measuring-the-landing, domain-packs, library-map (self-map), using-with-an-ai-partner
 - Machine-readable `skills.json` manifest; integrity CI (links + registration + manifest sync) + Mermaid render-check
-- Web-readable index.html; catalog + template; everything cross-linked
+- Web-readable index.html; optional live recommender in `web/` (vanilla JS, no build, manifest-driven)
+- Catalog + template; everything cross-linked
 
 ## What's next ▶ (see roadmap for the full list)
 

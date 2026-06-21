@@ -15,7 +15,7 @@ A new skill earns its place when it answers a *recurring need* that no existing 
    - the [catalog](skills/README.md),
    - the [recommendation engine](recommend/recommendation-engine.md) (which row/need routes to it),
    - the **Compose with** sections of related skills.
-4. Regenerate the manifest: `node scripts/build-manifest.mjs` (updates [`skills.json`](skills.json)).
+4. Regenerate the manifest: `node scripts/build-manifest.mjs` (updates [`skills.json`](skills.json) and `web/skills-data.js`).
 5. If you ship a diagram, prefer [diagrams-as-code](skills/diagramming/diagrams-as-code/) (Mermaid) so it's versionable.
 
 **CI enforces all of this** on push and PR (see [`.github/workflows/validate-diagrams.yml`](.github/workflows/validate-diagrams.yml)): every ```mermaid block must render, every internal link must resolve, every skill must be registered in the catalog, and `skills.json` must be in sync. Run the checks locally first:

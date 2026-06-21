@@ -53,6 +53,7 @@ visual-communication-skills/
 ├── index.html                     # Web-readable landing page (open in a browser)
 ├── skills.json                    # Machine-readable manifest (for agents & tools)
 ├── scripts/                       # check-mermaid · check-links · build-manifest
+├── web/                           # Optional live recommender (vanilla JS, no build)
 └── skills/
     ├── README.md                  # Full catalog (every skill, grouped, with status)
     ├── foundations/               # Cross-cutting — used by almost everything
@@ -94,7 +95,7 @@ This library doubles as **Agent Skills**. Point Claude Code (or any agent that r
 
 See **[`docs/using-with-an-ai-partner.md`](docs/using-with-an-ai-partner.md)** for the full recommend → compose → produce loop, and how to keep the partnership real rather than just extracting output.
 
-For programmatic use, **[`skills.json`](skills.json)** is a machine-readable manifest of every skill (name, family, status, one-liner, description, path), generated from the skill frontmatter and kept in sync by CI.
+For programmatic use, **[`skills.json`](skills.json)** is a machine-readable manifest of every skill (name, family, status, one-liner, description, path), generated from the skill frontmatter and kept in sync by CI. For a human, the same data drives an optional **[live recommender](web/)** (`web/index.html`) — open it from disk or serve the repo; no build step.
 
 ---
 

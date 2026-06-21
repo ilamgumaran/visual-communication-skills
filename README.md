@@ -1,0 +1,92 @@
+# Visual Communication Skills
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+A **modular, composable library of skills for drawing and presentations** — every form of visual communication, from a back-of-napkin sketch to a board-level deck, from an architecture diagram to a data story.
+
+It is built so you **take only what you need**. You are not meant to read it cover to cover. You arrive with a need ("I have to explain this system to new engineers", "I have 40 numbers and 5 minutes", "I need to draw this idea so a stranger gets it"), and the library hands you the few skills that fit — and tells you *why* those and not others.
+
+> **New here? Don't browse — get a recommendation.**
+> Go to **[`recommend/recommendation-engine.md`](recommend/recommendation-engine.md)**, find the row that matches your need, and it points you at the 2–4 skills worth your time right now.
+
+---
+
+## What this is built on
+
+This library is a sibling of the **HIO (Harmonized Intelligence Orchestration)** family — a body of work about orchestrating human (organic) and AI (inorganic) intelligence into partnerships that produce what neither could alone.
+
+| Layer | Repo | Relevance here |
+|---|---|---|
+| Cognition theory | [`thoughtexperiments`](https://github.com/ilamgumaran/thoughtexperiments) | How attention and meaning form — why a good diagram *lands* |
+| HIO framework | [`thought-org-with-human-ai-hybrid`](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid) | Resonance, win-win-win, asymmetry-as-invitation — the philosophy this library applies |
+| Engineering org | [`software-engineer-core-structure`](https://github.com/ilamgumaran/software-engineer-core-structure) | Where visual skills plug into roles and growth |
+| Agentic toolkit | [`software-engineering-hio-agent-framework`](https://github.com/ilamgumaran/software-engineering-hio-agent-framework) | The 6 agent types & cognitive functions that use these skills |
+
+You do **not** need to know HIO to use this library — every skill stands on its own craft. But the *shape* of the library comes from HIO, and **[`docs/philosophy.md`](docs/philosophy.md)** explains that shape in two minutes if you're curious.
+
+The one idea worth carrying in: **a visual is not finished when it is drawn. It is finished when the message lands in another mind.** That is the test every skill here is bent toward.
+
+---
+
+## How the library is organized
+
+Skills are small, self-contained, and composable — like instruments in an orchestra, not chapters in a textbook. You combine a few to do real work.
+
+```
+visual-communication-skills/
+├── recommend/
+│   └── recommendation-engine.md   # START HERE — need → recommended skills
+├── docs/
+│   ├── philosophy.md              # The HIO grounding (optional, 2 min)
+│   ├── how-to-choose.md           # How the recommendation logic works
+│   └── composition.md             # How to combine skills into real deliverables
+└── skills/
+    ├── README.md                  # Full catalog (every skill, grouped, with status)
+    ├── foundations/               # Cross-cutting — used by almost everything
+    ├── diagramming/               # Structure & systems: flow, architecture, sequence…
+    ├── data-visualization/        # Numbers → insight: charts, dashboards, data stories
+    ├── presentations/             # Decks & narrative: structure, slides, delivery
+    └── drawing/                   # Freehand & UI: wireframes, sketchnotes, illustration
+```
+
+### The five families
+
+| Family | Answers the question | Reach for it when… |
+|---|---|---|
+| **[Foundations](skills/foundations/)** | "Why does this look right / wrong?" | Anything visual — these underlie all other families |
+| **[Diagramming](skills/diagramming/)** | "How is this structured / how does it flow?" | Explaining a system, process, or relationship |
+| **[Data visualization](skills/data-visualization/)** | "What do these numbers *mean*?" | You have data and need to reveal an insight |
+| **[Presentations](skills/presentations/)** | "How do I take an audience somewhere?" | You must persuade, inform, or align a room |
+| **[Drawing](skills/drawing/)** | "How do I get the idea out of my head, fast?" | Early thinking, UI ideas, visual notes |
+
+---
+
+## How to use a single skill
+
+Each skill is one `SKILL.md` file with a consistent shape:
+
+1. **Frontmatter** — a one-paragraph description and *when to use it* (so an agent or a person can match it to a need).
+2. **When this fits / when it doesn't** — so you don't over-reach.
+3. **The partnership note** — what the human brings, what an AI partner brings (the asymmetry that makes the work better than either alone).
+4. **The craft** — principles, a repeatable process, recipes, and the common mistakes.
+5. **Compose with** — the other skills that pair naturally.
+
+Read only the skills the recommendation engine hands you. Ignore the rest until your need changes.
+
+---
+
+## Using this with an AI partner
+
+This library doubles as **Agent Skills**. Point Claude Code (or any agent that reads `SKILL.md` files) at this repo, describe your need, and it will select skills via the same recommendation logic a human would use — then help you produce the artifact. The skills are written for *both* readers: a person learning the craft, and an agent applying it. That dual-readership is deliberate — it's the asymmetry-as-invitation idea from HIO, made concrete.
+
+---
+
+## Contributing a new skill
+
+Copy [`skills/_template/SKILL.md`](skills/_template/SKILL.md), fill every section, add an entry to [`skills/README.md`](skills/README.md) and a row to the recommendation engine. A skill earns its place when it answers a *recurring need* that no existing skill covers. See [`docs/composition.md`](docs/composition.md) for how skills are meant to fit together.
+
+---
+
+## License
+
+MIT — fork it, adapt it, make it yours.

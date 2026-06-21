@@ -30,7 +30,7 @@ Hold those three. Now find your need.
 | How software components connect | **[architecture-diagrams](../skills/diagramming/architecture-diagrams/)** → [diagrams-as-code](../skills/diagramming/diagrams-as-code/) | Architecture has conventions (layers, boundaries) worth following |
 | How parties talk over time (APIs, protocols, handoffs) | **[sequence-diagrams](../skills/diagramming/sequence-diagrams/)** → [diagrams-as-code](../skills/diagramming/diagrams-as-code/) | Time-ordered messaging is what sequence diagrams are *for* |
 | Not sure which diagram type | **[choosing-a-diagram](../skills/diagramming/choosing-a-diagram/)** first | A 2-minute chooser that routes you correctly |
-| Data entities and their relationships | **choosing-a-diagram** → ER (see catalog) | |
+| Data entities and their relationships | **[choosing-a-diagram](../skills/diagramming/choosing-a-diagram/)** → [entity-relationship](../skills/diagramming/entity-relationship/) | |
 
 *Underlying foundations:* [visual-hierarchy](../skills/foundations/visual-hierarchy/), [layout-and-grids](../skills/foundations/layout-and-grids/).
 

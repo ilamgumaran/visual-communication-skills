@@ -27,8 +27,8 @@ Used by almost every other skill. When "something looks off," it's usually here.
 | [architecture-diagrams](diagramming/architecture-diagrams/) | How software components connect and where boundaries are | authored |
 | [sequence-diagrams](diagramming/sequence-diagrams/) | Interactions between parties over time | authored |
 | [diagrams-as-code](diagramming/diagrams-as-code/) | Versionable, diffable diagrams (Mermaid/Graphviz/PlantUML) | authored |
-| entity-relationship | Data entities and their relationships | planned |
-| mind-maps-and-concept-maps | Branching idea structures and concept linking | planned |
+| [entity-relationship](diagramming/entity-relationship/) | Data entities and their relationships | planned |
+| [mind-maps-and-concept-maps](diagramming/mind-maps-and-concept-maps/) | Branching idea structures and concept linking | planned |
 
 ## Data visualization — numbers into insight
 
@@ -37,7 +37,7 @@ Used by almost every other skill. When "something looks off," it's usually here.
 | [choosing-a-chart](data-visualization/choosing-a-chart/) | Pick the chart by the relationship in the data | authored |
 | [data-storytelling](data-visualization/data-storytelling/) | Make a number land as a decision | authored |
 | [dashboard-design](data-visualization/dashboard-design/) | Many metrics, monitored over time | authored |
-| infographics | Standalone, shareable visual explainers | planned |
+| [infographics](data-visualization/infographics/) | Standalone, shareable visual explainers | planned |
 
 ## Presentations — decks and narrative
 
@@ -55,7 +55,7 @@ Used by almost every other skill. When "something looks off," it's usually here.
 |---|---|---|
 | [wireframing](drawing/wireframing/) | Low-fidelity UI structure before pixels | authored |
 | [sketchnoting](drawing/sketchnoting/) | Drawing to think and remember (no art skill needed) | authored |
-| ui-mockups | Higher-fidelity interface design | planned |
+| [ui-mockups](drawing/ui-mockups/) | Higher-fidelity interface design | planned |
 | freehand-illustration | Custom illustration and visual metaphor | planned |
 
 ---

@@ -8,6 +8,8 @@ It is built so you **take only what you need**. You are not meant to read it cov
 
 > **New here? Don't browse — get a recommendation.**
 > Go to **[`recommend/recommendation-engine.md`](recommend/recommendation-engine.md)**, find the row that matches your need, and it points you at the 2–4 skills worth your time right now.
+>
+> **Want to see it in motion first?** The **[worked examples](examples/)** take a real need end to end — three questions → recommendation → composed skills → finished artifact.
 
 ---
 
@@ -36,6 +38,7 @@ Skills are small, self-contained, and composable — like instruments in an orch
 visual-communication-skills/
 ├── recommend/
 │   └── recommendation-engine.md   # START HERE — need → recommended skills
+├── examples/                      # Worked examples — the library in motion, end to end
 ├── docs/
 │   ├── philosophy.md              # The HIO grounding (optional, 2 min)
 │   ├── how-to-choose.md           # How the recommendation logic works

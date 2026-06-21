@@ -45,9 +45,9 @@ Answer the first question that matches:
 | A **process**: steps, decisions, branches | Flowchart | [flowcharts](../flowcharts/) |
 | **Components** of a system and how they connect | Architecture diagram | [architecture-diagrams](../architecture-diagrams/) |
 | **Messages between parties over time** | Sequence diagram | [sequence-diagrams](../sequence-diagrams/) |
-| **Data entities** and their relationships | ER diagram | (planned — see catalog) |
+| **Data entities** and their relationships | ER diagram | [entity-relationship](../entity-relationship/) |
 | A **hierarchy / containment / breakdown** | Tree or nested boxes | [flowcharts](../flowcharts/) (tree layout) |
-| **Branching ideas** from a center | Mind map | (planned) |
+| **Branching ideas** from a center | Mind map | [mind-maps-and-concept-maps](../mind-maps-and-concept-maps/) |
 | **States** and transitions between them | State diagram | [diagrams-as-code](../diagrams-as-code/) (Mermaid `stateDiagram`) |
 | **Steps over time / a roadmap** | Timeline / Gantt | [diagrams-as-code](../diagrams-as-code/) |
 | **Numbers / quantities** | Not a diagram — a chart | [choosing-a-chart](../../data-visualization/choosing-a-chart/) |

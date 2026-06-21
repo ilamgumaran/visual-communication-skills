@@ -22,7 +22,7 @@ status: authored
 
 - A *process* over time → [flowcharts](../flowcharts/).
 - *Message ordering* between components → [sequence-diagrams](../sequence-diagrams/).
-- Database schema specifically → ER diagram (planned).
+- Database schema specifically → [entity-relationship](../entity-relationship/).
 
 ## The partnership note
 

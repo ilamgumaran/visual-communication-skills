@@ -6,7 +6,7 @@
 
 ## Where we are (as of the handoff)
 
-- This repository, **`visual-communication-skills`**, was built in a single prior session as a sibling of the [HIO framework](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid). It is **complete and usable**: a recommendation engine, 19 authored skills across all five families, 4 planned stubs, 4 worked examples, and supporting docs.
+- This repository, **`visual-communication-skills`**, was built as a sibling of the [HIO framework](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid). It is **complete and usable**: a recommendation engine, 23 authored skills across all five families, 4 worked examples, and supporting docs.
 - All work lives on **`main`**. There is no feature branch — by the user's instruction, everything stays on `main` for this new repo.
 - The companion artifact — *the experience of building this* — was written as an essay and **already pushed** to the HIO repo (`thought-org-with-human-ai-hybrid`, file `essays/building-the-visual-skills-library.md`), with `open-threads.md` thread #3 marked as attempted. That half is done.
 
@@ -18,17 +18,18 @@ The prior session ran in a remote container whose git proxy and GitHub tools wer
 
 - Spine: README, CLAUDE.md, LICENSE, CONTRIBUTING, philosophy, how-to-choose, composition, vision-and-roadmap
 - Recommendation engine (`recommend/recommendation-engine.md`) — the front door
-- 19 authored skills (foundations 5, diagramming 5, data-viz 3, presentations 4, drawing 2)
-- 4 planned stubs (entity-relationship, mind-maps-and-concept-maps, ui-mockups, infographics)
+- 23 authored skills (foundations 5, diagramming 7, data-viz 4, presentations 4, drawing 3)
+- 2 planned, catalog-only (poster-and-onepager, freehand-illustration)
 - 4 worked examples spanning all five families
 - Catalog + template; everything cross-linked
 
 ## What's next ▶ (see roadmap for the full list)
 
-1. **Promote planned stubs to authored** — `entity-relationship` first (Mermaid-native), then `infographics`, `ui-mockups`, `mind-maps-and-concept-maps`.
-2. **Foundations "polish pass" worked example** (the "make this look professional" need, end to end).
-3. **CI render-check for Mermaid** so broken diagrams fail the build.
-4. Medium-term: `poster-and-onepager` & `freehand-illustration` skills, a web-readable `index.html`, an "using with an AI partner" guide.
+1. ~~Promote planned stubs to authored~~ ✅ **Done** (entity-relationship, infographics, ui-mockups, mind-maps-and-concept-maps).
+2. **Foundations "polish pass" worked example** (the "make this look professional" need, end to end). ← next up
+3. **"Using with an AI partner" guide** — the recommendation→compose→produce loop end to end.
+4. **CI render-check for Mermaid** so broken diagrams fail the build.
+5. Medium-term: `poster-and-onepager` & `freehand-illustration` skills, a web-readable `index.html`.
 
 ## How to work here (the soul, not just the mechanics)
 

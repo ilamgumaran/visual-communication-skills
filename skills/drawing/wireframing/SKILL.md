@@ -21,7 +21,7 @@ status: authored
 
 ## When it doesn't (reach for these instead)
 
-- Final visual design / pixel-level polish → high-fidelity mockups (planned skill) or a design tool.
+- Final visual design / pixel-level polish → [ui-mockups](../ui-mockups/) or a design tool.
 - A *process* rather than a screen → [flowcharts](../../diagramming/flowcharts/).
 - Capturing ideas/notes freehand → [sketchnoting](../sketchnoting/).
 

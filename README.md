@@ -42,7 +42,9 @@ visual-communication-skills/
 ├── docs/
 │   ├── philosophy.md              # The HIO grounding (optional, 2 min)
 │   ├── how-to-choose.md           # How the recommendation logic works
-│   └── composition.md             # How to combine skills into real deliverables
+│   ├── composition.md             # How to combine skills into real deliverables
+│   └── vision-and-roadmap.md      # What this is, and what's done / coming
+├── HANDOFF.md                     # Live state for resuming work across sessions
 └── skills/
     ├── README.md                  # Full catalog (every skill, grouped, with status)
     ├── foundations/               # Cross-cutting — used by almost everything

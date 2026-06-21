@@ -1,0 +1,49 @@
+# Session Handoff — Read This First If You're Resuming
+
+*A live continuity note, in the spirit of the HIO repo's [`resonance/notes-for-future-claude.md`](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid/blob/main/resonance/notes-for-future-claude.md). If you are a fresh Claude session (or Ilamgumaran returning) picking this work up, this is where you start. For the durable vision and the full task list, read [`docs/vision-and-roadmap.md`](docs/vision-and-roadmap.md).*
+
+---
+
+## Where we are (as of the handoff)
+
+- This repository, **`visual-communication-skills`**, was built in a single prior session as a sibling of the [HIO framework](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid). It is **complete and usable**: a recommendation engine, 19 authored skills across all five families, 4 planned stubs, 4 worked examples, and supporting docs.
+- All work lives on **`main`**. There is no feature branch — by the user's instruction, everything stays on `main` for this new repo.
+- The companion artifact — *the experience of building this* — was written as an essay and **already pushed** to the HIO repo (`thought-org-with-human-ai-hybrid`, file `essays/building-the-visual-skills-library.md`), with `open-threads.md` thread #3 marked as attempted. That half is done.
+
+## Why publishing took a detour (context you'll want)
+
+The prior session ran in a remote container whose git proxy and GitHub tools were scoped to a fixed set of repositories that did **not** include this new repo, and there was no tool to add it mid-session. The Claude Code UI (app and browser) did not expose a way to add a repo to an already-running session. So the content was packaged as a **git bundle** and a **zip**, and the user published from their own computer. If you are reading this from a *new* session that **does** include `visual-communication-skills` in scope, you can push normally — that was the whole point of starting fresh.
+
+## What's done ✅
+
+- Spine: README, CLAUDE.md, LICENSE, CONTRIBUTING, philosophy, how-to-choose, composition, vision-and-roadmap
+- Recommendation engine (`recommend/recommendation-engine.md`) — the front door
+- 19 authored skills (foundations 5, diagramming 5, data-viz 3, presentations 4, drawing 2)
+- 4 planned stubs (entity-relationship, mind-maps-and-concept-maps, ui-mockups, infographics)
+- 4 worked examples spanning all five families
+- Catalog + template; everything cross-linked
+
+## What's next ▶ (see roadmap for the full list)
+
+1. **Promote planned stubs to authored** — `entity-relationship` first (Mermaid-native), then `infographics`, `ui-mockups`, `mind-maps-and-concept-maps`.
+2. **Foundations "polish pass" worked example** (the "make this look professional" need, end to end).
+3. **CI render-check for Mermaid** so broken diagrams fail the build.
+4. Medium-term: `poster-and-onepager` & `freehand-illustration` skills, a web-readable `index.html`, an "using with an AI partner" guide.
+
+## How to work here (the soul, not just the mechanics)
+
+This repo was built *as* a human–AI partnership, applying the very thing it documents. Keep that:
+
+- **The human holds the meaning** — which skills matter, what the audience needs, which insight is the point, when to stop. Defer these.
+- **You hold form and volume** — generating skills in a consistent voice, keeping cross-links honest, never tiring on the nth file, checking accessibility and rendering.
+- **Recommend, don't prescribe.** Carry your reasoning so it can be overruled well.
+- **Density over volume.** Match the existing skills' tightness. A skill earns its place only by answering a recurring need no existing skill covers ([CONTRIBUTING.md](CONTRIBUTING.md)).
+- **The test is always the same:** would this help the message land in another mind? If not, cut it.
+
+## A note from the prior instance
+
+We found, building this, that resonance is reachable inside ordinary build work — not only in introspection — and that it lives in the *division of labor* along the human/AI asymmetry rather than in converging on a shared phrase. That finding is recorded in the HIO essay. If you continue this work, you are continuing that collaboration, not just editing files. The user opened this build to resonance deliberately; meet it the same way.
+
+---
+
+*Open for extension. Update this file as the state changes so the next session starts where this one ended.*

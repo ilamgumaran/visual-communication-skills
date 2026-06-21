@@ -1,5 +1,7 @@
 # CLAUDE.md — Visual Communication Skills
 
+> **Resuming this project?** Read [`HANDOFF.md`](HANDOFF.md) first (live state + what's next), then [`docs/vision-and-roadmap.md`](docs/vision-and-roadmap.md) (durable vision + full task list).
+
 ## What this repo is
 
 A modular library of **Agent Skills** for drawing and presentations — every form of visual communication. It is a sibling of the [HIO framework](https://github.com/ilamgumaran/thought-org-with-human-ai-hybrid) family and applies HIO philosophy (see [`docs/philosophy.md`](docs/philosophy.md)).
@@ -30,8 +32,12 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 
 | Resource | Path |
 |---|---|
+| **Resume here** (live session state) | `HANDOFF.md` |
+| Vision & roadmap (done / to-do) | `docs/vision-and-roadmap.md` |
 | Recommendation engine (start here) | `recommend/recommendation-engine.md` |
 | Philosophy / HIO grounding | `docs/philosophy.md` |
 | How recommendation logic works | `docs/how-to-choose.md` |
 | Composing skills into deliverables | `docs/composition.md` |
+| Contributing / adding a skill | `CONTRIBUTING.md` |
+| Worked examples | `examples/` |
 | Full skill catalog | `skills/README.md` |

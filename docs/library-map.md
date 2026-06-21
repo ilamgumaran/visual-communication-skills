@@ -1,10 +1,20 @@
 # The Library, Mapped
 
-*This library is about making things clear visually — so here it is, mapped with its own [diagramming](../skills/diagramming/) skills. The diagram below is written in [diagrams-as-code](../skills/diagramming/diagrams-as-code/) and rendered by the same CI check that validates every other diagram in the repo. The library practicing what it preaches.*
+*This library is about making things clear visually — so here it is, mapped with its own [diagramming](../skills/diagramming/) skills. It ships in **two renderings of the same truth**: a crafted image for organic (human) minds, and Mermaid source for inorganic (machine) minds. That duality is a principle in its own right — see [two renderings for two minds](two-renderings-for-two-minds.md).*
 
 ---
 
-## How a need moves through the library
+## The organic rendering — crafted for the human eye
+
+![The library's flow, art-directed: a need enters the recommendation engine, is composed through meaning → form → polish, tested for whether it landed, all resting on the foundations.](../assets/library-map.png)
+
+*Hand-crafted in [`assets/library-map.svg`](../assets/library-map.svg) (versionable text) and rendered to PNG by `npm run render`. Symmetry, balance, and soft elevation aren't decoration here — for an organic mind they're how the map is grasped at a glance.*
+
+---
+
+## The inorganic rendering — Mermaid source
+
+*The same flow as [diagrams-as-code](../skills/diagramming/diagrams-as-code/): auto-laid, diff-able, and validated by the same CI check that renders every other diagram in the repo.*
 
 ```mermaid
 flowchart TD

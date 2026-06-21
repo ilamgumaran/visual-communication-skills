@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="780" viewBox="0 0 960 780" font-family="DejaVu Sans">
+  <!-- Organic-intelligence rendering of the library self-map. The same content as the
+       Mermaid diagram in docs/library-map.md, but art-directed: one calm accent, a
+       symmetric vertical spine, soft elevation, generous whitespace, and a deepening
+       tint across meaning -> form -> polish. SVG is the source (versionable text);
+       PNG is rendered by scripts/render-images.mjs. -->
+  <defs>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#2a3556" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="780" fill="#ffffff"/>
+
+  <!-- Header -->
+  <text x="480" y="58" text-anchor="middle" font-size="14" letter-spacing="3" font-weight="700" fill="#8a90a0">VISUAL COMMUNICATION SKILLS</text>
+  <text x="480" y="98" text-anchor="middle" font-size="30" font-weight="700" fill="#1d2533">How a need becomes a message that lands</text>
+
+  <!-- 1 · Your need -->
+  <rect x="392" y="138" width="176" height="48" rx="24" fill="#f7f8fb" stroke="#dde2ea" filter="url(#soft)"/>
+  <text x="480" y="168" text-anchor="middle" font-size="18" font-weight="700" fill="#3a4252">Your need</text>
+  <line x1="480" y1="186" x2="480" y2="210" stroke="#aeb4c2" stroke-width="2"/>
+  <polygon points="474,210 486,210 480,220" fill="#aeb4c2"/>
+
+  <!-- 2 · Recommendation engine (focal) -->
+  <rect x="268" y="224" width="424" height="74" rx="16" fill="#4f46e5" filter="url(#soft)"/>
+  <text x="480" y="258" text-anchor="middle" font-size="21" font-weight="700" fill="#ffffff">Recommendation Engine</text>
+  <text x="480" y="282" text-anchor="middle" font-size="13" fill="#cdd0fb">routes you by relationship · audience · medium</text>
+  <line x1="480" y1="298" x2="480" y2="324" stroke="#aeb4c2" stroke-width="2"/>
+  <polygon points="474,324 486,324 480,334" fill="#aeb4c2"/>
+
+  <!-- 3 · Compose: meaning -> form -> polish -->
+  <text x="480" y="360" text-anchor="middle" font-size="13" letter-spacing="2" font-weight="700" fill="#8a90a0">COMPOSE</text>
+  <rect x="150" y="374" width="190" height="86" rx="14" fill="#eef0fe" stroke="#d3d7f8" filter="url(#soft)"/>
+  <text x="245" y="412" text-anchor="middle" font-size="17" font-weight="700" fill="#2a3142">MEANING</text>
+  <text x="245" y="434" text-anchor="middle" font-size="12" fill="#6b7484">the one point</text>
+  <rect x="385" y="374" width="190" height="86" rx="14" fill="#e1e4fd" stroke="#c3c8f5" filter="url(#soft)"/>
+  <text x="480" y="412" text-anchor="middle" font-size="17" font-weight="700" fill="#2a3142">FORM</text>
+  <text x="480" y="434" text-anchor="middle" font-size="12" fill="#6b7484">diagram · chart · slide</text>
+  <rect x="620" y="374" width="190" height="86" rx="14" fill="#d2d6fb" stroke="#b6bcf2" filter="url(#soft)"/>
+  <text x="715" y="412" text-anchor="middle" font-size="17" font-weight="700" fill="#2a3142">POLISH</text>
+  <text x="715" y="434" text-anchor="middle" font-size="12" fill="#6b7484">the foundations</text>
+  <!-- connectors -->
+  <line x1="340" y1="417" x2="378" y2="417" stroke="#aeb4c2" stroke-width="2"/>
+  <polygon points="378,412 378,422 387,417" fill="#aeb4c2"/>
+  <line x1="575" y1="417" x2="613" y2="417" stroke="#aeb4c2" stroke-width="2"/>
+  <polygon points="613,412 613,422 622,417" fill="#aeb4c2"/>
+  <line x1="480" y1="460" x2="480" y2="498" stroke="#aeb4c2" stroke-width="2"/>
+  <polygon points="474,498 486,498 480,508" fill="#aeb4c2"/>
+
+  <!-- 4 · Did it land? (rounded diamond, enlarged) -->
+  <rect x="424" y="510" width="108" height="108" rx="20" fill="#ffffff" stroke="#4f46e5" stroke-width="2" filter="url(#soft)" transform="rotate(45 478 564)"/>
+  <text x="478" y="559" text-anchor="middle" font-size="16" font-weight="700" fill="#1d2533">Did it</text>
+  <text x="478" y="580" text-anchor="middle" font-size="16" font-weight="700" fill="#1d2533">land?</text>
+
+  <!-- success out -->
+  <line x1="556" y1="564" x2="704" y2="564" stroke="#aeb4c2" stroke-width="2"/>
+  <polygon points="704,558 704,570 714,564" fill="#aeb4c2"/>
+  <text x="630" y="554" text-anchor="middle" font-size="12" font-weight="700" fill="#15915f">yes</text>
+  <rect x="716" y="540" width="156" height="48" rx="24" fill="#e3f5ec" stroke="#b7e4cf" filter="url(#soft)"/>
+  <text x="794" y="570" text-anchor="middle" font-size="16" font-weight="700" fill="#15915f">It landed ✓</text>
+
+  <!-- return loop (kept left of the cards; labelled near the engine) -->
+  <path d="M 424 564 C 228 564, 96 548, 96 430 C 96 312, 150 250, 262 250" fill="none" stroke="#bfb6ef" stroke-width="2" stroke-dasharray="6 6"/>
+  <polygon points="262,244 262,256 272,250" fill="#bfb6ef"/>
+  <text x="174" y="220" text-anchor="middle" font-size="12" font-weight="700" fill="#7c6fd0">not yet</text>
+  <text x="174" y="237" text-anchor="middle" font-size="12" fill="#9a90d8">fix upstream</text>
+
+  <!-- 5 · Foundations underlie everything -->
+  <rect x="80" y="650" width="800" height="84" rx="16" fill="#f5f7fa" stroke="#e4e8ee" filter="url(#soft)"/>
+  <text x="120" y="684" font-size="15" letter-spacing="1" font-weight="700" fill="#3a4252">FOUNDATIONS</text>
+  <text x="120" y="706" font-size="12" fill="#8a90a0">underlie everything</text>
+  <circle cx="332" cy="692" r="6" fill="#6b7280"/><text x="348" y="697" font-size="13" fill="#3a4252">hierarchy</text>
+  <circle cx="456" cy="692" r="6" fill="#2563eb"/><text x="472" y="697" font-size="13" fill="#3a4252">layout</text>
+  <circle cx="560" cy="692" r="6" fill="#0d9488"/><text x="576" y="697" font-size="13" fill="#3a4252">type</text>
+  <circle cx="652" cy="692" r="6" fill="#d97706"/><text x="668" y="697" font-size="13" fill="#3a4252">color</text>
+  <circle cx="746" cy="692" r="6" fill="#7c3aed"/><text x="762" y="697" font-size="13" fill="#3a4252">accessibility</text>
+</svg>

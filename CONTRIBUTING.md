@@ -16,7 +16,7 @@ A new skill earns its place when it answers a *recurring need* that no existing 
    - the [recommendation engine](recommend/recommendation-engine.md) (which row/need routes to it),
    - the **Compose with** sections of related skills.
 4. Regenerate the manifest: `node scripts/build-manifest.mjs` (updates [`skills.json`](skills.json) and `web/skills-data.js`). Skills are installable as Claude Code Agent Skills via `node scripts/package-skills.mjs` — see [installing-as-agent-skills](docs/installing-as-agent-skills.md).
-5. If you ship a diagram, prefer [diagrams-as-code](skills/diagramming/diagrams-as-code/) (Mermaid) so it's versionable.
+5. If you ship a diagram, prefer [diagrams-as-code](skills/diagramming/diagrams-as-code/) (Mermaid) so it's versionable. For a diagram that's *a face* (a README hero, an onboarding doc), also ship an **organic rendering** — a hand-crafted SVG in [`assets/`](assets/) rendered to PNG with `npm run render`. See [two renderings for two minds](docs/two-renderings-for-two-minds.md). Craft the SVG, render it, and *look at the PNG* — iterate on balance and symmetry until it feels right.
 
 **CI enforces all of this** on push and PR (see [`.github/workflows/validate-diagrams.yml`](.github/workflows/validate-diagrams.yml)): every ```mermaid block must render, every internal link must resolve, every skill must be registered in the catalog, and `skills.json` must be in sync. Run the checks locally first:
 

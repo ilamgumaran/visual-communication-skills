@@ -5,6 +5,10 @@
 
 A **modular, composable library of skills for drawing and presentations** — every form of visual communication, from a back-of-napkin sketch to a board-level deck, from an architecture diagram to a data story.
 
+![How a need becomes a message that lands: it enters the recommendation engine, is composed through meaning → form → polish, tested for whether it landed, all resting on the foundations.](assets/library-map.png)
+
+> *Above is the library's own map, shown in its **organic-intelligence rendering** — hand-crafted for the human eye. The same map exists as [Mermaid source](docs/library-map.md) for machines. Keeping [two renderings for two minds](docs/two-renderings-for-two-minds.md) is itself a principle here.*
+
 It is built so you **take only what you need**. You are not meant to read it cover to cover. You arrive with a need ("I have to explain this system to new engineers", "I have 40 numbers and 5 minutes", "I need to draw this idea so a stranger gets it"), and the library hands you the few skills that fit — and tells you *why* those and not others.
 
 > **New here? Don't browse — get a recommendation.**
@@ -48,12 +52,14 @@ visual-communication-skills/
 │   ├── installing-as-agent-skills.md # Install into Claude Code as native Agent Skills
 │   ├── measuring-the-landing.md   # Every skill's "did it land?" test, in one practice
 │   ├── domain-packs.md            # Opinionated starting sets by role/field
-│   ├── library-map.md             # The library diagrammed with its own skills
+│   ├── library-map.md             # The library mapped — crafted image + Mermaid
+│   ├── two-renderings-for-two-minds.md # Organic vs inorganic rendering — a principle
 │   └── vision-and-roadmap.md      # What this is, and what's done / coming
 ├── HANDOFF.md                     # Live state for resuming work across sessions
 ├── index.html                     # Web-readable landing page (open in a browser)
 ├── skills.json                    # Machine-readable manifest (for agents & tools)
-├── scripts/                       # check-mermaid · check-links · build-manifest
+├── assets/                        # Hand-crafted SVGs + rendered PNGs (organic renderings)
+├── scripts/                       # check-mermaid · check-links · build-manifest · render-images · package-skills
 ├── web/                           # Optional live recommender (vanilla JS, no build)
 └── skills/
     ├── README.md                  # Full catalog (every skill, grouped, with status)

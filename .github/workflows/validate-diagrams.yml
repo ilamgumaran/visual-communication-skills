@@ -37,3 +37,15 @@ jobs:
         run: npm install -g @mermaid-js/mermaid-cli
       - name: Render and validate all Mermaid diagrams
         run: node scripts/check-mermaid.mjs
+
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install dependencies
+        run: npm install
+      - name: Render crafted SVGs (fails if any SVG is broken)
+        run: npm run render

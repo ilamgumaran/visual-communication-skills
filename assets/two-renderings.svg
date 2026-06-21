@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="DejaVu Sans">
+  <!-- Illustration for docs/two-renderings-for-two-minds.md. Same content (A -> B -> C)
+       rendered two ways: left for inorganic minds (plain, exact, auto-laid), right for
+       organic minds (crafted, warm, balanced). The contrast IS the argument. -->
+  <defs>
+    <filter id="soft2" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="3" stdDeviation="7" flood-color="#2a3556" flood-opacity="0.13"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="560" fill="#ffffff"/>
+
+  <!-- Header -->
+  <text x="480" y="50" text-anchor="middle" font-size="13" letter-spacing="3" font-weight="700" fill="#8a90a0">A PRINCIPLE</text>
+  <text x="480" y="88" text-anchor="middle" font-size="29" font-weight="700" fill="#1d2533">Two renderings, one truth</text>
+  <text x="480" y="118" text-anchor="middle" font-size="14" fill="#6b7484">The same idea needs different forms for different kinds of mind.</text>
+
+  <!-- one truth, splitting two ways -->
+  <rect x="406" y="142" width="148" height="42" rx="21" fill="#eef0fe" stroke="#cfd3f7" filter="url(#soft2)"/>
+  <text x="480" y="169" text-anchor="middle" font-size="15" font-weight="700" fill="#4f46e5">one idea</text>
+  <path d="M 430 184 C 380 210, 300 210, 262 232" fill="none" stroke="#c2c7d4" stroke-width="2"/>
+  <polygon points="266,224 258,236 272,236" fill="#c2c7d4"/>
+  <path d="M 530 184 C 580 210, 660 210, 698 232" fill="none" stroke="#c2c7d4" stroke-width="2"/>
+  <polygon points="694,224 702,236 688,236" fill="#c2c7d4"/>
+
+  <!-- ===== LEFT: inorganic ===== -->
+  <rect x="56" y="236" width="412" height="284" rx="18" fill="#f5f8fa" stroke="#e1e7ec"/>
+  <text x="80" y="272" font-size="14" letter-spacing="1" font-weight="700" fill="#475569">FOR INORGANIC MINDS</text>
+  <text x="80" y="293" font-size="12.5" fill="#7b8794">the source — exact, versionable, auto-laid</text>
+  <!-- plain auto-laid A->B->C -->
+  <rect x="212" y="316" width="100" height="38" rx="3" fill="#e6e9ee" stroke="#c2cad4"/>
+  <text x="262" y="340" text-anchor="middle" font-size="15" font-weight="700" fill="#475569">A</text>
+  <line x1="262" y1="354" x2="262" y2="376" stroke="#a7b0bd" stroke-width="2"/><polygon points="256,376 268,376 262,385" fill="#a7b0bd"/>
+  <rect x="212" y="386" width="100" height="38" rx="3" fill="#e6e9ee" stroke="#c2cad4"/>
+  <text x="262" y="410" text-anchor="middle" font-size="15" font-weight="700" fill="#475569">B</text>
+  <line x1="262" y1="424" x2="262" y2="446" stroke="#a7b0bd" stroke-width="2"/><polygon points="256,446 268,446 262,455" fill="#a7b0bd"/>
+  <rect x="212" y="456" width="100" height="38" rx="3" fill="#e6e9ee" stroke="#c2cad4"/>
+  <text x="262" y="480" text-anchor="middle" font-size="15" font-weight="700" fill="#475569">C</text>
+  <text x="392" y="406" text-anchor="middle" font-size="12" fill="#9aa3b0">logical,</text>
+  <text x="392" y="423" text-anchor="middle" font-size="12" fill="#9aa3b0">not always</text>
+  <text x="392" y="440" text-anchor="middle" font-size="12" fill="#9aa3b0">lovely</text>
+
+  <!-- ===== RIGHT: organic ===== -->
+  <rect x="492" y="236" width="412" height="284" rx="18" fill="#fbf8f5" stroke="#efe6dd"/>
+  <text x="516" y="272" font-size="14" letter-spacing="1" font-weight="700" fill="#9a5b2c">FOR ORGANIC MINDS</text>
+  <text x="516" y="293" font-size="12.5" fill="#a9785a">the craft — symmetry, balance, feel</text>
+  <!-- crafted A->B->C: rounded, shadowed, warm, balanced -->
+  <rect x="648" y="312" width="116" height="46" rx="15" fill="#fff1e2" stroke="#f4cda0" filter="url(#soft2)"/>
+  <text x="706" y="340" text-anchor="middle" font-size="16" font-weight="700" fill="#b4631f">A</text>
+  <path d="M 706 358 C 706 368, 706 372, 706 378" fill="none" stroke="#e0a86a" stroke-width="2.5"/><polygon points="699,378 713,378 706,388" fill="#e0a86a"/>
+  <rect x="648" y="389" width="116" height="46" rx="15" fill="#ffe7ef" stroke="#f6b9cb" filter="url(#soft2)"/>
+  <text x="706" y="417" text-anchor="middle" font-size="16" font-weight="700" fill="#c03f63">B</text>
+  <path d="M 706 435 C 706 445, 706 449, 706 455" fill="none" stroke="#ef9bb4" stroke-width="2.5"/><polygon points="699,455 713,455 706,465" fill="#ef9bb4"/>
+  <rect x="648" y="466" width="116" height="46" rx="15" fill="#eae7fe" stroke="#c5bdf6" filter="url(#soft2)"/>
+  <text x="706" y="494" text-anchor="middle" font-size="16" font-weight="700" fill="#5b4bd6">C</text>
+  <text x="828" y="406" text-anchor="middle" font-size="12" font-weight="700" fill="#b07a4e">easy</text>
+  <text x="828" y="423" text-anchor="middle" font-size="12" font-weight="700" fill="#b07a4e">to</text>
+  <text x="828" y="440" text-anchor="middle" font-size="12" font-weight="700" fill="#b07a4e">feel</text>
+
+  <!-- footer line -->
+  <text x="480" y="548" text-anchor="middle" font-size="13" fill="#8a90a0">Keep both. Mermaid for the machine and the diff; the crafted image for the human and the glance.</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "name": "visual-communication-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A modular, composable library of visual communication skills.",
+  "scripts": {
+    "manifest": "node scripts/build-manifest.mjs",
+    "render": "node scripts/render-images.mjs",
+    "package-skills": "node scripts/package-skills.mjs",
+    "check": "node scripts/check-links.mjs && node scripts/build-manifest.mjs --check && node scripts/package-skills.mjs --check"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

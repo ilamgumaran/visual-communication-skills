@@ -42,6 +42,8 @@ Every skill is a `SKILL.md` with YAML frontmatter (`name`, `description`) and a 
 | Measuring the landing (every skill's test) | `docs/measuring-the-landing.md` |
 | Domain packs (starting sets by role) | `docs/domain-packs.md` |
 | The library, mapped (self-map diagram) | `docs/library-map.md` |
+| Two renderings for two minds (organic vs inorganic) | `docs/two-renderings-for-two-minds.md` |
+| Hand-crafted images (SVG source + PNG) | `assets/` (render: `npm run render`) |
 | Machine-readable manifest | `skills.json` (generated — `node scripts/build-manifest.mjs`) |
 | Install as Claude Code Agent Skills | `docs/installing-as-agent-skills.md` (`node scripts/package-skills.mjs`) |
 | Contributing / adding a skill | `CONTRIBUTING.md` |

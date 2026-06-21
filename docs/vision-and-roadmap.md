@@ -81,7 +81,7 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 6. ~~A web-readable `index.html`~~ ✅ **Done** (built to practice the foundations it teaches).
 
 ### Longer-term
-7. **Rendered diagram images** committed alongside sources for non-Markdown viewers.
+7. ~~Rendered diagram images for non-Markdown viewers~~ ✅ **Done, and deepened into a principle** — see *Two renderings for two minds* below.
 8. ~~A measurement note — how to test "did it land?"~~ ✅ **Done** (`docs/measuring-the-landing.md`).
 9. ~~Domain packs — opinionated bundles by field~~ ✅ **Done** (`docs/domain-packs.md`).
 
@@ -91,6 +91,10 @@ Ordered roughly by leverage. None is a prerequisite for using the library today.
 - [x] **Self-map** `docs/library-map.md` — the library diagrammed with its own skills.
 - [x] **Live recommender** in `web/` — vanilla JS, no build, powered by the manifest; kept separate so the core stays pure Markdown. Works from disk (`file://`) or served.
 - [x] **Installable as Agent Skills** — `docs/installing-as-agent-skills.md` + `scripts/package-skills.mjs` flatten the family layout into a Claude Code skills root. Makes the "doubles as Agent Skills" claim real; no edits to skills needed.
+- [x] **Two renderings for two minds** — crafted SVG/PNG renderings for organic (human) comprehension alongside Mermaid for inorganic (machine) use. `docs/two-renderings-for-two-minds.md`, `assets/` (hand-crafted SVGs), `scripts/render-images.mjs` (`npm run render`). The library self-map and the principle both ship in this dual form.
+
+### Possible next (organic renderings)
+- Hand-craft organic SVG/PNG versions of more high-stakes diagrams (e.g. the architecture worked example, a family-overview hero). The pipeline and pattern are in place; it's now per-diagram craft.
 
 ### Explicitly *not* doing (and why)
 - **A monolithic "drawing course."** Antithetical to select-what-you-need.

@@ -84,9 +84,9 @@ This library doubles as **Agent Skills**. Point Claude Code (or any agent that r
 
 ---
 
-## Contributing a new skill
+## Contributing
 
-Copy [`skills/_template/SKILL.md`](skills/_template/SKILL.md), fill every section, add an entry to [`skills/README.md`](skills/README.md) and a row to the recommendation engine. A skill earns its place when it answers a *recurring need* that no existing skill covers. See [`docs/composition.md`](docs/composition.md) for how skills are meant to fit together.
+Copy [`skills/_template/SKILL.md`](skills/_template/SKILL.md), fill every section, add an entry to [`skills/README.md`](skills/README.md) and a row to the recommendation engine. A skill earns its place when it answers a *recurring need* that no existing skill covers. Full guidance — including how to promote a `planned` stub to `authored` — is in [`CONTRIBUTING.md`](CONTRIBUTING.md); see [`docs/composition.md`](docs/composition.md) for how skills fit together.
 
 ---
 

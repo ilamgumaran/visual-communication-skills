@@ -8,5 +8,6 @@ Each example is honest about the **partnership**: where the human's judgment dro
 |---|---|---|
 | [Explaining a system to new engineers](explaining-a-system-to-new-engineers.md) | "New hires take weeks to understand our auth flow" | Diagramming + Foundations |
 | [Turning churn data into a decision](turning-churn-data-into-a-decision.md) | "We have churn numbers but leadership won't act" | Data viz + Presentations |
+| [A boardroom funding ask](a-boardroom-funding-ask.md) | "15 minutes with the board to ask for headcount" | Presentations + Data viz |
 
 Read one. Then go to the [recommendation engine](../recommend/recommendation-engine.md) with your own need.
